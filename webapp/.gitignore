@@ -1,0 +1,4 @@
+node_modules/
+# Un-ignore the webapp lockfile so installs are reproducible.
+# The root .gitignore excludes package-lock.json globally; this overrides it.
+!package-lock.json
